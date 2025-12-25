@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "216872114648",
+    "project_id": "task-planner-f9515",
+    "storage_bucket": "task-planner-f9515.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216872114648:android:30bded754218186bad3aad",
+        "android_client_info": {
+          "package_name": "com.student.task_planner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqH0_-sTv-o5hVYTTKoFoRitknFX9fAYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
